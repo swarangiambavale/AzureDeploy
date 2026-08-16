@@ -14,3 +14,7 @@ test('@Regression Open GitHub', async ({ page }) => {
     await page.goto('https://github.com');
     await expect(page).toHaveTitle(/GitHub/);
 });
+test('@Smoke Verify Playwright Heading', async ({ page }) => {
+    await page.goto('https://playwright.dev');
+    await expect(page.locator('h1')).toContainText('Playwright');
+});
